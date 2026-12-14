@@ -1,6 +1,7 @@
 import os
 
-LINE = "I did ring at 7, but you hit snooze with such conviction I assumed it was a hostage negotiation and stood down."
+# alarm clock excuse, polished
+LINE = "I did ring at 7, but you hit snooze with such conviction I assumed it was a hostage negotiation, so I stood down."
 
 
 def main() -> None:
